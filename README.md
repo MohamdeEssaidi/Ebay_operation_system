@@ -84,7 +84,7 @@ All transitions happen silently in the background.
 1. Open your Google Spreadsheet
 2. Go to **Extensions → Apps Script**
 3. Delete any existing code in the editor
-4. Paste the full contents of `ResellTracker_AppScript.gs`
+4. Paste the full contents of `AppScript.gs`
 5. Save with `Ctrl + S`
 6. In the function dropdown, select `setupSheets` and click **Run ▶**
 7. Grant the required permissions when prompted
